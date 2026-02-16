@@ -1,0 +1,15 @@
+.container {
+    width: 70px;
+    background-color: white;
+    height: 100%;
+    border-right: 1px solid #e5e7eb;
+    color: black;
+    transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 0;
+}
+.container:hover {
+    width: 250px;
+}
